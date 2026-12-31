@@ -78,6 +78,4 @@ Veritabanı `127.0.0.1:5432` üzerinde dinler. Durdurmak için:
 docker compose down
 ```
 
-## Çalışma önceliği
 
-Önce Project 1 üzerinde çalışın. Project 2'nin dokümantasyonu hazır tutulabilir; ancak ilk projenin temel AI, RAG, API, React, veritabanı, test ve Docker akışı tamamlanmadan Project 2'ye geçmeyin.
